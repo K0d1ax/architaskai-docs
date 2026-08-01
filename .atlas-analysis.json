@@ -1,0 +1,85 @@
+{
+  "projectType": "saas",
+  "projectName": "Architask AI",
+  "projectDescription": "Architask AI is an AI-powered platform that helps teams and individuals plan, break down, and manage complex projects and tasks with intelligent automation.",
+  "theme": "luma",
+  "primaryColor": "#6C63FF",
+  "lightColor": "#8B85FF",
+  "darkColor": "#4B44CC",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/projects",
+              "concepts/tasks",
+              "concepts/ai-assistant",
+              "concepts/workspaces"
+            ]
+          },
+          {
+            "group": "Using Architask AI",
+            "pages": [
+              "guides/creating-projects",
+              "guides/task-breakdown",
+              "guides/ai-planning",
+              "guides/collaboration",
+              "guides/progress-tracking"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/github",
+              "integrations/slack"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "settings/workspace",
+              "settings/billing",
+              "settings/notifications"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "Support",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered task breakdown from high-level goals",
+    "Intelligent project planning and scheduling",
+    "Collaborative workspaces for teams",
+    "Progress tracking and milestone management",
+    "Integrations with GitHub, Slack, and other tools",
+    "Smart prioritization and dependency mapping",
+    "Natural language task creation",
+    "Customizable project templates"
+  ],
+  "publicApiSurface": []
+}

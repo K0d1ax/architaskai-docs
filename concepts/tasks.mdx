@@ -1,0 +1,82 @@
+---
+title: "What Are Tasks in Architask AI?"
+sidebarTitle: "Tasks"
+description: "Tasks are the individual units of work in Architask AI. Understand how to create, structure, prioritize, and track tasks for maximum productivity."
+---
+
+Tasks are the building blocks of every project in Architask AI. Each task represents a single, actionable piece of work — something specific that needs to be done, assigned, and tracked to completion. Whether you're writing a unit test, designing a landing page, or scheduling a meeting, a task captures what needs to happen, who's responsible, and when it's due. Well-structured tasks keep your team aligned and ensure nothing slips through the cracks.
+
+## What Is a Task?
+
+A task is an individual unit of work that lives inside a project. Every task you create gives you a structured place to record the details your team needs to act on it confidently. Tasks move through defined statuses as work progresses, and they can be assigned, prioritized, labeled, and linked to other tasks.
+
+The AI Assistant can generate entire sets of tasks for you automatically based on a project goal — so you don't always need to create tasks from scratch. Whether you create tasks manually or let the AI plan them out, each task follows the same structure.
+
+## Task Anatomy
+
+Every task in Architask AI shares a consistent set of fields. Using these fields consistently across your project makes filtering, reporting, and prioritization far more effective.
+
+| Field | Description |
+|---|---|
+| **Title** | A short, action-oriented name for the task that makes its purpose immediately clear. |
+| **Description** | Detailed notes, context, acceptance criteria, or instructions that help the assignee complete the work. |
+| **Status** | The current state of the task: **To Do**, **In Progress**, **In Review**, **Done**, or **Blocked**. |
+| **Priority** | How urgent or important the task is: **Critical**, **High**, **Medium**, or **Low**. |
+| **Assignee** | The team member responsible for completing the task. A task can have one primary assignee. |
+| **Due Date** | The date by which the task should be completed. Overdue tasks are highlighted automatically. |
+| **Labels** | Custom tags you define for filtering and grouping tasks — for example, `backend`, `design`, or `urgent`. |
+| **Dependencies** | Other tasks that must be completed before this task can begin. Blocked tasks are clearly flagged. |
+
+## Subtasks
+
+When a task is too large to treat as a single unit of work, you can break it down into subtasks. Subtasks live inside a parent task and each behave like a full task — they have their own title, assignee, status, and due date.
+
+<CardGroup cols={2}>
+  <Card title="Why Use Subtasks?" icon="list-tree" href="/guides/task-breakdown">
+    Subtasks let you decompose complex work without cluttering your main project board. The parent task shows overall progress based on how many subtasks are complete.
+  </Card>
+  <Card title="AI Task Breakdown" icon="wand-magic-sparkles" href="/concepts/ai-assistant">
+    The AI Assistant can automatically generate subtasks when it detects that a task is too broad — saving you the manual effort of breaking down large pieces of work.
+  </Card>
+</CardGroup>
+
+Subtask completion rolls up to the parent task automatically. When all subtasks are marked **Done**, Architask AI prompts you to close the parent task too.
+
+## Task Dependencies
+
+Dependencies let you express the order in which work must happen. When you mark Task B as dependent on Task A, Architask AI visually flags Task B as blocked until Task A is complete. This makes sequencing explicit and prevents teammates from picking up work before its prerequisites are ready.
+
+<Accordion title="How to Add a Dependency">
+  <Steps>
+    <Step title="Open the task you want to block">
+      Click any task on your project board to open its detail panel.
+    </Step>
+    <Step title="Find the Dependencies field">
+      Scroll down in the task detail panel to the **Dependencies** section and click **Add Dependency**.
+    </Step>
+    <Step title="Search for the blocking task">
+      Type the name of the task that must be completed first. Architask AI searches across all tasks in the project.
+    </Step>
+    <Step title="Save the link">
+      Select the task from the results. The dependency is saved immediately and the task status updates to **Blocked** if the prerequisite is not yet done.
+    </Step>
+  </Steps>
+</Accordion>
+
+You can view all dependencies visually in the **Timeline view** of your project, where blocking relationships appear as connecting lines between tasks.
+
+## AI-Generated Tasks
+
+You don't always have to create tasks manually. The Architask AI Assistant can read a plain-language description of your project goal and automatically generate a full, structured task list — complete with titles, descriptions, priorities, labels, and dependencies.
+
+This is especially useful when you're starting a new project phase, planning a sprint, or tackling an unfamiliar type of work where you're not sure how to break things down.
+
+<CardGroup cols={1}>
+  <Card title="Learn About the AI Assistant" icon="robot" href="/concepts/ai-assistant">
+    Discover how the AI Assistant turns natural language goals into actionable, prioritized task plans in seconds.
+  </Card>
+</CardGroup>
+
+<Tip>
+  Use labels to group tasks by theme — for example, `backend`, `design`, or `urgent` — so you can filter your board quickly and focus on the work that matters most right now.
+</Tip>

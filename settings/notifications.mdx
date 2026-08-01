@@ -1,0 +1,136 @@
+---
+title: "Notification Preferences in Architask AI"
+sidebarTitle: "Notifications"
+description: "Customize how and when Architask AI notifies you about task assignments, due dates, mentions, and project updates via email, browser, and Slack."
+---
+
+Architask AI keeps you informed about the work that matters most to you through email, in-app browser notifications, and Slack messages. You control exactly which events trigger notifications and through which channels — so you stay up to date without being overwhelmed by noise. Your notification preferences are personal to your account and don't affect your teammates' settings.
+
+## Accessing Notification Settings
+
+To open your notification preferences, click your **profile icon** in the top-right corner of the app and select **Notification Settings** from the dropdown. You can also navigate to **Settings > Notifications** from the left sidebar.
+
+---
+
+## Notification Channels
+
+Architask AI delivers notifications through three channels. You can enable or disable each channel independently for every event type.
+
+<Tabs>
+  <Tab title="Email">
+    Email notifications are sent to the address associated with your Architask AI account. They're ideal for events you want a permanent record of or need to act on outside the app.
+
+    **Events that can trigger email notifications:**
+    - **Task assigned to you** — when someone assigns a task directly to you
+    - **Due date reminder (24h before)** — a heads-up that a task deadline is approaching
+    - **@mention in comment** — when someone tags you in a task or project comment
+    - **Task moved to Blocked** — when a task you own or follow is marked as blocked
+    - **Milestone reached** — when a project milestone is completed
+    - **Weekly digest** — a summary of your tasks, upcoming due dates, and project activity
+
+    To update which events send you emails, go to **Settings > Notifications** and toggle the **Email** column for each event.
+  </Tab>
+  <Tab title="Browser">
+    Browser notifications appear inside Architask AI as a badge and alert on the **bell icon** (🔔) in the top navigation bar. Clicking the bell opens the Notifications panel, where you can review, filter, and mark notifications as read.
+
+    **Events that can trigger browser notifications:**
+    - **Task assigned to you**
+    - **Due date reminder (24h before)**
+    - **@mention in comment**
+    - **Task moved to Blocked**
+    - **Milestone reached**
+    - **Task status changed** — when any task you're following changes status (e.g., To Do → In Progress)
+
+    Browser notifications are available whenever you're logged into Architask AI. They do not require a separate browser permission since they appear inside the app itself.
+  </Tab>
+  <Tab title="Slack">
+    Slack notifications send real-time messages directly to your connected Slack account. You must connect Slack before enabling this channel — see the [Slack integration guide](/integrations/slack) for setup instructions.
+
+    **Events that can trigger Slack notifications:**
+    - **Task assigned to you**
+    - **Due date reminder (24h before)**
+    - **@mention in comment**
+    - **Task moved to Blocked**
+    - **Milestone reached**
+
+    Once connected, Architask AI sends Slack notifications as direct messages from the Architask AI bot. You can also configure project-level Slack channels from **Settings > Integrations > Slack**.
+  </Tab>
+</Tabs>
+
+---
+
+## Notification Events Reference
+
+This table shows every notification event, which channels support it, and whether it's enabled by default for new accounts.
+
+| Event | Email | Browser | Slack | Default |
+|---|---|---|---|---|
+| Task assigned to you | ✓ | ✓ | ✓ | On |
+| Due date reminder (24h before) | ✓ | ✓ | ✓ | On |
+| @mention in comment | ✓ | ✓ | ✓ | On |
+| Task moved to Blocked | ✓ | ✓ | ✓ | On |
+| Milestone reached | ✓ | ✓ | ✓ | On |
+| Task status changed | — | ✓ | — | Off |
+| Weekly digest | ✓ | — | — | On |
+
+---
+
+## Customizing Your Notifications
+
+<Steps>
+  <Step title="Open Notification Settings">
+    Go to **Settings > Notifications** from the left sidebar, or click your profile icon (top right) and select **Notification Settings**.
+  </Step>
+  <Step title="Toggle channels for each event">
+    For every event in the list, you'll see toggles for Email, Browser, and Slack. Turn each channel on or off according to your preference. Changes are saved automatically as you toggle.
+  </Step>
+  <Step title="Adjust due date reminder timing">
+    For the **Due date reminder** event, click the **Reminder timing** dropdown and select how far in advance you want to be notified: **24 hours**, **48 hours**, or **1 week** before the due date.
+  </Step>
+  <Step title="Save your preferences">
+    Click **Save Preferences** at the bottom of the page to confirm all your changes. A confirmation banner will appear when your settings have been saved successfully.
+  </Step>
+</Steps>
+
+<Tip>
+  If you're getting too many notifications, start by disabling **Task status changed** — this is the highest-volume event for active projects and is turned off by default for good reason.
+</Tip>
+
+---
+
+## Do Not Disturb
+
+The Do Not Disturb (DND) schedule lets you block off hours when you don't want to receive browser or Slack notifications — ideal for evenings, weekends, or focus time.
+
+To set up a DND schedule:
+
+1. Go to **Settings > Notifications > Do Not Disturb**.
+2. Toggle **Enable Do Not Disturb** on.
+3. Set your **start time** and **end time** using the time pickers.
+4. Choose which **days of the week** DND applies.
+5. Click **Save Schedule**.
+
+During DND hours, Architask AI suppresses all browser and Slack notifications. Email notifications are **not** suppressed — they continue to deliver normally and will be waiting in your inbox when DND ends. If you need to pause emails too, disable individual email toggles in the main Notifications settings.
+
+<Note>
+  Email notifications are sent to the email address associated with your Architask AI account. To update your email address, go to **Profile Settings** from your profile icon in the top-right corner.
+</Note>
+
+---
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Slack Integration" icon="slack" href="/integrations/slack">
+    Connect Slack to receive task and project notifications in your team channels.
+  </Card>
+  <Card title="Workspace Settings" icon="gear" href="/settings/workspace">
+    Manage workspace members, roles, and general configuration.
+  </Card>
+  <Card title="Billing Settings" icon="credit-card" href="/settings/billing">
+    View and manage your Architask AI plan and payment details.
+  </Card>
+  <Card title="Troubleshooting" icon="wrench" href="/help/troubleshooting">
+    Fix common issues with missing or duplicate notifications.
+  </Card>
+</CardGroup>

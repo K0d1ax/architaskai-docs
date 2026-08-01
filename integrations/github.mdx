@@ -1,0 +1,90 @@
+---
+title: "Connect Architask AI with GitHub for Issue Sync"
+sidebarTitle: "GitHub"
+description: "Link Architask AI tasks to GitHub Issues, automatically update task status from commits, and keep your project board in sync with your code repository."
+---
+
+The GitHub integration bridges your project management and your codebase by keeping Architask AI tasks and GitHub Issues in sync. As your team creates branches, opens pull requests, and merges code, Architask AI automatically reflects that progress on your task board — so your project status always matches the reality of your repository.
+
+## What the GitHub Integration Does
+
+- Syncs Architask AI tasks with GitHub Issues using two-way sync, so changes on either side are reflected in both places
+- Automatically moves tasks to **In Progress** when a linked branch is created
+- Automatically moves tasks to **In Review** when a pull request referencing the task is opened
+- Automatically moves tasks to **Done** when the linked pull request is merged
+- Links individual commits to tasks when you include the task ID in your commit message
+
+## Prerequisites
+
+Before you connect GitHub, make sure you have:
+
+- An Architask AI account with **Admin** or **Owner** role in your workspace
+- A GitHub account with **admin access** to the repository you want to connect
+
+## Connecting GitHub
+
+<Steps>
+  <Step title="Open Workspace Settings">
+    Go to **Workspace Settings > Integrations** from your workspace menu.
+  </Step>
+  <Step title="Click Connect">
+    Find GitHub in the integrations list and click **Connect**.
+  </Step>
+  <Step title="Authorize with GitHub">
+    Click **Authorize with GitHub**. You'll be redirected to GitHub's OAuth authorization screen to grant Architask AI access.
+  </Step>
+  <Step title="Grant Repository Access">
+    On GitHub's OAuth screen, choose whether to grant access to all repositories or specific ones, then confirm the authorization.
+  </Step>
+  <Step title="Select Repositories">
+    Back in Architask AI, select which repositories you want to connect to your workspace.
+  </Step>
+  <Step title="Save">
+    Click **Save** to activate the integration. Two-way sync will begin immediately for the selected repositories.
+  </Step>
+</Steps>
+
+## Linking Tasks to GitHub Issues
+
+Once your GitHub integration is active, you can link any Architask AI task directly to a GitHub Issue:
+
+- Open the task you want to link and click **Link GitHub Issue** in the task detail panel.
+- Search for an existing GitHub Issue by title or number, or create a new issue directly from Architask AI.
+- Two-way sync ensures that updates made in GitHub — such as closing an issue or adding a label — are automatically reflected in Architask AI, and vice versa.
+
+## Using Commit Messages to Update Task Status
+
+You can link commits to tasks and trigger automatic status changes by including your task ID in your commit message. Architask AI monitors your connected repositories for recognized patterns.
+
+Reference a task in any commit message using square brackets around the task ID:
+
+```bash
+git commit -m "feat: add OAuth support [AT-42]"
+```
+
+**Supported patterns:**
+
+| Pattern | Effect |
+|---|---|
+| `[AT-123]` | Links the commit to task AT-123 with no status change |
+| `closes [AT-123]` | Moves task AT-123 to **Done** |
+| `fixes [AT-123]` | Moves task AT-123 to **Done** |
+
+<Note>
+  Task IDs are shown in the task detail panel header (e.g., AT-42). You can copy the ID directly from there to use in commit messages and branch names.
+</Note>
+
+<Tip>
+  Set up branch naming conventions like `feature/AT-42-add-oauth` to automatically trigger status updates when you create a branch. Architask AI detects the task ID in the branch name and moves the task to **In Progress**.
+</Tip>
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="GitHub connection is not syncing">
+    If tasks and issues are no longer syncing, Architask AI's access to your GitHub account may have been revoked. In GitHub, go to **Settings > Applications > Authorized OAuth Apps** and verify that Architask AI is still listed and authorized. If it has been revoked, reconnect from **Workspace Settings > Integrations > GitHub**.
+  </Accordion>
+  <Accordion title="Task status not updating from PR">
+    If opening or merging a pull request isn't updating your task status, check that the PR title or description includes the task ID in square brackets (e.g., `[AT-42]`). The task ID must appear in the PR itself — not only in the branch name — for status automation to trigger.
+  </Accordion>
+</AccordionGroup>

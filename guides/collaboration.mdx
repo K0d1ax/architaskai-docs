@@ -1,0 +1,97 @@
+---
+title: "Collaborate with Your Team in Architask AI"
+sidebarTitle: "Collaboration"
+description: "Invite team members, assign tasks, share projects, and keep everyone aligned using Architask AI's collaboration tools and real-time updates."
+---
+
+Architask AI is built for teams. Every project, task, and comment is a shared space where your team can coordinate work, communicate in context, and stay aligned without switching to a separate messaging tool. This guide covers how to invite people to your workspace, assign tasks, communicate through task comments, and control who can access what.
+
+## Invite Team Members to Your Workspace
+
+Before you can assign tasks or share projects with your team, each person needs to be a member of your workspace. Workspace membership is managed from Workspace Settings.
+
+<Steps>
+  <Step title="Open Workspace Settings">
+    Click your workspace name in the top-left corner of the app and select **Workspace Settings** from the dropdown menu. Then navigate to the **Members** tab.
+  </Step>
+  <Step title="Start the invite flow">
+    Click **Invite Member**. An invite dialog opens where you can add one or more people at a time.
+  </Step>
+  <Step title="Enter the email address">
+    Type the team member's email address in the input field. To invite multiple people at once, separate each address with a comma or press Enter after each one to add it to the list.
+  </Step>
+  <Step title="Assign a role">
+    Choose the role that matches the level of access this person should have:
+    - **Admin** — can manage workspace settings, members, and all projects
+    - **Member** — can create and edit projects and tasks within their access level
+    - **Viewer** — can view projects and tasks but cannot make changes
+  </Step>
+  <Step title="Send the invite">
+    Click **Send Invite**. Each invitee receives an email with a link to accept the invitation and join the workspace. Until they accept, their status shows as **Pending** in the Members list.
+  </Step>
+</Steps>
+
+## Workspace Roles
+
+Each role in Architask AI comes with a specific set of permissions. The table below summarizes what each role can do.
+
+| Role | What they can do |
+|------|-----------------|
+| **Owner** | Full control over the workspace, including billing, deletion, and transferring ownership. There is one Owner per workspace. |
+| **Admin** | Manage workspace settings, invite and remove members, change member roles, and access all projects. |
+| **Member** | Create, edit, and complete tasks. Create projects. Access projects based on visibility settings. |
+| **Viewer** | View projects and tasks they have been granted access to. Cannot create, edit, or delete anything. |
+
+## Assign Tasks to Team Members
+
+Assigning tasks makes ownership clear and ensures each team member knows exactly what they're responsible for.
+
+- Open any task by clicking on it. The task detail panel opens on the right.
+- Click the **Assignee** field and select a team member from the dropdown. The dropdown shows all workspace members who have access to the project.
+- The assignee receives an in-app notification and an optional email notification (based on their [notification preferences](/settings/notifications)) letting them know a task has been assigned to them.
+- To assign a task to more than one person, click **+ Add Co-assignee** after selecting the primary assignee. Co-assignees appear alongside the primary assignee in all views and also receive notifications.
+
+## Task Comments and @Mentions
+
+Every task has a dedicated comments thread where your team can discuss the work, share updates, and ask questions — all in context, without leaving the project.
+
+- Open a task and scroll to the **Comments** section at the bottom of the detail panel.
+- Type your message in the comment field and press **Enter** (or click **Post**) to publish it.
+- Type `@username` anywhere in a comment to mention a specific team member. They receive an immediate notification with a link directly to the comment.
+- Attach files by clicking the **paperclip icon** in the comment toolbar, or paste an image directly from your clipboard into the comment field. Supported formats include PNG, JPG, GIF, and PDF.
+
+<Tip>
+  Use @mentions in task comments to loop in the right person without sending a separate message. Mentioning someone in context — on the task itself — keeps the full conversation history in one place and makes it easy for anyone to catch up later.
+</Tip>
+
+## Project-Level Sharing
+
+In addition to workspace membership, you can control access at the individual project level. This is useful when you want to share a specific project with a subset of your workspace members, or when you want to open a project to the entire workspace.
+
+- To add specific members to a project, open the project and go to **Project Settings > Members**. Click **Add Member** and select the workspace members you want to grant access to. You can set each person's project role independently of their workspace role.
+- To make a project visible to everyone in the workspace, go to **Project Settings > General** and change the **Visibility** setting to **Workspace**. All workspace members can then find and view the project, even if they weren't explicitly added.
+
+## Real-Time Updates
+
+Every change made in Architask AI — whether it's a task status update, a new comment, a priority change, or a reassignment — is reflected immediately for all team members who have the project open. You don't need to refresh the page to see what your teammates are doing. Status badges, assignee fields, and progress bars all update live as work moves forward.
+
+<Note>
+  Only Admins and the workspace Owner can change a member's workspace role. Members cannot promote themselves or others. If you need to update someone's role, ask your workspace Admin or Owner to make the change from **Workspace Settings > Members**.
+</Note>
+
+## Related Guides
+
+<CardGroup cols={2}>
+  <Card title="Creating Projects" icon="folder-plus" href="/guides/creating-projects">
+    Set up a new project, configure visibility, and manage project members.
+  </Card>
+  <Card title="Progress Tracking" icon="chart-line" href="/guides/progress-tracking">
+    Monitor task completion, milestones, and overdue work across your project.
+  </Card>
+  <Card title="Slack Integration" icon="slack" href="/integrations/slack">
+    Connect Architask AI to Slack to receive task notifications in your channels.
+  </Card>
+  <Card title="Notification Settings" icon="bell" href="/settings/notifications">
+    Configure which events trigger notifications and how you receive them.
+  </Card>
+</CardGroup>

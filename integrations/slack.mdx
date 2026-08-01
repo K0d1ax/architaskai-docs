@@ -1,0 +1,97 @@
+---
+title: "Get Architask AI Notifications in Slack"
+sidebarTitle: "Slack"
+description: "Connect Architask AI to Slack to receive task assignment notifications, due date reminders, and project updates directly in your Slack channels."
+---
+
+The Slack integration brings Architask AI activity into the conversations where your team already works. Instead of checking Architask AI constantly for updates, you receive targeted notifications in Slack — whether that's a personal DM when a task is assigned to you, or a channel message when your project hits a milestone. You stay informed without leaving Slack.
+
+## What the Slack Integration Does
+
+- Sends task assignment notifications to the assignee's Slack DM as soon as a task is assigned
+- Posts project-wide updates to a designated Slack channel so your whole team stays aligned
+- Delivers due date reminders 24 hours before a task is due, giving assignees time to act
+- Notifies the task assignee when a task is moved to **Blocked** so blockers get resolved quickly
+- Routes @mention notifications from task comments to the mentioned user's Slack DM
+
+## Prerequisites
+
+Before you connect Slack, make sure you have:
+
+- **Workspace Admin** or **Owner** role in Architask AI
+- **Slack workspace admin access**, or permission from your Slack admin to add apps to the workspace
+
+## Connecting Slack
+
+<Steps>
+  <Step title="Open Workspace Settings">
+    Go to **Workspace Settings > Integrations** from your workspace menu.
+  </Step>
+  <Step title="Click Connect">
+    Find Slack in the integrations list and click **Connect**.
+  </Step>
+  <Step title="Add to Slack">
+    Click **Add to Slack**. You'll be redirected to Slack's authorization screen to confirm the connection.
+  </Step>
+  <Step title="Authorize the App">
+    Choose the Slack workspace you want to connect and click **Allow** to grant Architask AI the necessary permissions.
+  </Step>
+  <Step title="Select a Default Channel">
+    Back in Architask AI, choose the default Slack channel where project-wide notifications will be posted.
+  </Step>
+  <Step title="Save">
+    Click **Save** to activate the integration. Notifications will begin flowing to Slack based on your configuration.
+  </Step>
+</Steps>
+
+## Configuring Notification Types
+
+After connecting Slack, you can control exactly which events trigger notifications. Go to **Workspace Settings > Integrations > Slack > Configure** and toggle each notification type on or off:
+
+<Tabs>
+  <Tab title="Personal Notifications">
+    These notifications go directly to each user's Slack DM:
+
+    - **Task assigned to me** — notifies you the moment a task is assigned to you
+    - **Task due date reminder** — sends a reminder 24 hours before any task assigned to you is due
+    - **Task moved to Blocked** — alerts you when a task you own is blocked and needs attention
+    - **@mention in task comment** — notifies you when someone @mentions you in a task comment
+  </Tab>
+  <Tab title="Channel Notifications">
+    These notifications are posted to a Slack channel and are visible to all members:
+
+    - **Project milestone reached** — announces when a project milestone is completed
+    - **Project updates** — posts a summary when significant project-wide changes occur
+
+    For channel notifications, select which Slack channel receives project-wide updates in **Workspace Settings > Integrations > Slack > Configure**.
+  </Tab>
+</Tabs>
+
+## Per-Project Slack Channels
+
+You can route notifications from specific projects to different Slack channels, keeping activity organized across your team's Slack workspace. To set a per-project channel:
+
+1. Open the project you want to configure.
+2. Go to **Project Settings > Integrations > Slack**.
+3. Select the Slack channel where this project's notifications should be posted.
+
+The per-project channel setting overrides the workspace default for all channel-level notifications from that project.
+
+<Tip>
+  Route project-specific notifications to dedicated Slack channels (e.g., **#project-launch**, **#team-backend**) to keep your team's Slack organized and ensure the right people see the right updates.
+</Tip>
+
+<Note>
+  Personal notifications — including task assignments and @mentions — are always sent to the individual user's Slack DM, regardless of channel settings.
+</Note>
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Not receiving Slack notifications">
+    First, confirm the Slack integration is still authorized by going to **Workspace Settings > Integrations** and checking that Slack shows as connected. If it has been disconnected, reconnect it using the steps above. Next, go to **Workspace Settings > Integrations > Slack > Configure** and verify that the notification types you expect are toggled on. If you still don't receive notifications, ask your Slack workspace admin to confirm the Architask AI app hasn't been removed from your Slack workspace.
+  </Accordion>
+  <Accordion title="Notifications going to the wrong channel">
+    If project notifications are appearing in an unexpected channel, check your per-project Slack channel settings. Go to **Project Settings > Integrations > Slack** for the affected project and confirm the correct channel is selected. Per-project channel settings always override the workspace-level default.
+  </Accordion>
+</AccordionGroup>

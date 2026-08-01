@@ -1,0 +1,56 @@
+---
+title: "Integrations: Connect Architask AI with Your Tools"
+sidebarTitle: "Overview"
+description: "Connect Architask AI with GitHub, Slack, and other tools to sync tasks, automate workflows, and keep your team's tools in sync."
+---
+
+Architask AI connects with the tools your team already uses, so you spend less time switching between apps and more time getting work done. Integrations let you sync tasks, automate status updates, and bring project notifications directly into your existing workflows — all configured securely from your workspace settings.
+
+## Available Integrations
+
+<CardGroup cols={2}>
+  <Card title="GitHub" icon="github" href="/integrations/github">
+    Sync tasks with GitHub Issues and automatically link commits, branches, and pull requests to your Architask AI tasks.
+  </Card>
+  <Card title="Slack" icon="slack" href="/integrations/slack">
+    Get task assignment notifications, due date reminders, and project updates delivered directly to your Slack channels.
+  </Card>
+  <Card title="Jira (Coming Soon)" icon="j" href="/integrations/overview">
+    Sync Architask AI tasks with Jira issues and keep your boards in alignment across both platforms. Coming soon.
+  </Card>
+  <Card title="Notion (Coming Soon)" icon="n" href="/integrations/overview">
+    Connect Architask AI projects to Notion databases and surface task progress alongside your team's docs. Coming soon.
+  </Card>
+</CardGroup>
+
+## How Integrations Work
+
+Integrations in Architask AI operate at the workspace level, meaning a Workspace Admin or Owner sets them up once and they become available across your workspace. Once a workspace-level integration is active, you can fine-tune its behavior on a per-project basis from each project's own settings. All integrations use secure OAuth connections — Architask AI never stores your third-party credentials directly, and you can revoke access at any time from the connected app's authorization settings.
+
+## Setting Up an Integration
+
+<Steps>
+  <Step title="Open Workspace Settings">
+    Go to **Workspace Settings > Integrations** from the left sidebar or your workspace menu.
+  </Step>
+  <Step title="Find and Connect">
+    Locate the integration you want to enable and click **Connect**.
+  </Step>
+  <Step title="Authorize via OAuth">
+    Complete the authorization on the third-party app's OAuth screen. You'll be redirected back to Architask AI automatically once access is granted.
+  </Step>
+  <Step title="Configure Scope">
+    Select which projects, repositories, or channels the integration applies to. You can always adjust this later.
+  </Step>
+  <Step title="Save Your Settings">
+    Click **Save** to activate the integration. It will begin syncing or delivering notifications based on your configuration immediately.
+  </Step>
+</Steps>
+
+<Note>
+  Only Workspace Admins and Owners can connect or disconnect integrations.
+</Note>
+
+<Tip>
+  You can configure integrations per-project from **Project Settings > Integrations**.
+</Tip>

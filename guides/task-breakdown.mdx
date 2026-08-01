@@ -1,0 +1,74 @@
+---
+title: "Break Down Complex Goals into Actionable Tasks"
+sidebarTitle: "Task Breakdown"
+description: "Use Architask AI to decompose large projects into structured, prioritized tasks. Learn manual and AI-assisted approaches to task breakdown."
+---
+
+Effective task breakdown is the foundation of successful project execution. When you split a large, ambiguous goal into small, concrete tasks, your team always knows what to do next, blockers surface earlier, and progress becomes measurable. Architask AI gives you two ways to break down work: manually — where you define every task yourself — or with AI assistance, where the AI generates a structured task list from a plain-English description of your goal.
+
+## Manual Task Breakdown
+
+Manual breakdown gives you direct control over every task. Use this approach when you already have a clear picture of the work involved or when you want to define tasks collaboratively with your team.
+
+<Steps>
+  <Step title="Add a new task">
+    Open a project and click **+ Add Task** at the bottom of any task group or column. The task input field appears inline in the current view.
+  </Step>
+  <Step title="Enter the task title">
+    Type a clear, specific task title and press **Enter** to save it. The task is created immediately and added to the project. Use verb-led titles that describe a concrete action — for example, "Design login screen mockup" rather than "Login screen."
+  </Step>
+  <Step title="Add task details">
+    Click the task to open the detail panel on the right side of the screen. From here you can:
+    - Add a longer **description** with context, acceptance criteria, or links
+    - Set a **priority** level: Urgent, High, Medium, or Low
+    - Assign the task to a **team member**
+    - Set a **due date** using the date picker
+    - Apply **labels** to group related tasks
+  </Step>
+  <Step title="Add subtasks">
+    Inside the task detail panel, click **+ Add Subtask** to break the task down further. Subtasks appear as a checklist within the parent task and contribute to its completion percentage. Each subtask can have its own assignee and due date.
+  </Step>
+  <Step title="Link dependencies">
+    Click **Add Dependency** in the task detail panel and search for the task that must be completed before this one can start. Architask AI marks the current task as **Blocked** if its dependency is not yet done, and visualizes the relationship in the Timeline view.
+  </Step>
+</Steps>
+
+## AI-Assisted Task Breakdown
+
+When you're starting from a high-level goal and need help structuring the work, the AI Assistant can generate a complete task list from a description you provide. The more detail you give, the more relevant and actionable the output.
+
+<Steps>
+  <Step title="Open the AI Assistant">
+    Open the project and click the **AI Assistant** wand icon in the project toolbar. The AI Assistant panel opens on the right side of the screen.
+  </Step>
+  <Step title="Describe your goal">
+    Type a detailed description of the goal or feature you want to plan. Include context such as the tech stack, methodology, team roles, or scope. The more specific your description, the more accurate the AI-generated task list will be. See the [AI Planning guide](/guides/ai-planning) for prompt-writing strategies.
+  </Step>
+  <Step title="Generate tasks">
+    Click **Generate Tasks**. Architask AI processes your prompt and returns a structured list of tasks, complete with suggested titles, descriptions, and groupings. Generation typically takes a few seconds.
+  </Step>
+  <Step title="Review the suggested tasks">
+    Read through the AI-generated task list carefully. Check that task titles are clear and specific, the scope matches your expectations, groupings make sense for your workflow, and no important work is missing. You can edit any task title or description inline before accepting it.
+  </Step>
+  <Step title="Add tasks to the project">
+    Select the tasks you want to keep — use **Select All** to accept the full list, or check individual tasks to add only a subset. Click **Add to Project** to insert the selected tasks. Tasks appear immediately in your chosen project view.
+  </Step>
+</Steps>
+
+## Best Practices for Task Breakdown
+
+Regardless of whether you break down tasks manually or with AI assistance, the following practices will help you create a task list that's easy to execute and track.
+
+- **Keep tasks small.** Aim for tasks that one person can complete in one sitting — roughly 1–4 hours of work. If a task takes longer, break it down further.
+- **Use clear, verb-led task titles.** Start every task title with an action verb that describes exactly what needs to be done. For example: "Design login screen mockup," "Write unit tests for auth module," or "Deploy staging environment."
+- **Add dependencies to reflect real sequencing.** If task B can't start until task A is finished, link them explicitly. This prevents your team from starting work out of order and helps surface scheduling risks early.
+- **Group related tasks with labels.** Use labels like `frontend`, `backend`, `design`, or `QA` to make it easy to filter and assign work by area.
+- **Review and refine with your team before assigning.** Share the task list in a team review session before locking in assignments. Your team will catch missing tasks, incorrect priorities, and unclear titles that you might have overlooked.
+
+<Tip>
+  If a task feels too large to estimate or assign, use the AI Assistant to break it into subtasks automatically. In the AI Assistant panel, type "Break down this task: [paste your task title here]" and click **Generate Tasks** to get a detailed subtask list.
+</Tip>
+
+<Warning>
+  Avoid creating tasks that are too vague — for example, "Work on auth" or "Fix bugs." Vague tasks are difficult to assign, estimate, and track. The more specific a task title is, the easier it is for your team to understand what done looks like and move the work forward with confidence.
+</Warning>

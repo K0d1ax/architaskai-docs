@@ -1,0 +1,110 @@
+---
+title: "Track Project Progress and Milestones in Architask AI"
+sidebarTitle: "Progress Tracking"
+description: "Monitor project health, track task completion, set milestones, and use dashboards to keep your team on schedule with Architask AI."
+---
+
+Knowing where your project stands at any given moment is just as important as planning the work in the first place. Architask AI gives you a real-time view of task completion, overdue work, upcoming deadlines, and milestone progress — so you can catch problems early, keep your team focused, and communicate status to stakeholders with confidence.
+
+## Project Dashboard Overview
+
+Every project in Architask AI has a dedicated dashboard that summarizes its current health at a glance. To open it, click **Dashboard** in the project's top navigation bar.
+
+The dashboard displays:
+
+- **Total tasks** — the total number of tasks in the project across all statuses
+- **Tasks by status** — a breakdown of how many tasks are in each status (To Do, In Progress, In Review, Done, Blocked)
+- **Completion percentage** — the proportion of tasks marked as Done out of the total task count
+- **Overdue tasks** — a count of tasks whose due date has passed and that are not yet marked Done
+- **Upcoming due dates** — a list of tasks due in the next 7 days, sorted by date
+
+At the top of every project view — not just the dashboard — a **progress bar** shows the overall completion percentage. This gives you a quick sense of project health without navigating away from your task list.
+
+## Task Statuses
+
+Architask AI uses a five-status workflow that maps to the natural progression of work. Every task moves through these statuses as it advances toward completion.
+
+| Status | Meaning |
+|--------|---------|
+| **To Do** | The task has been created and is ready to be worked on but has not started yet. |
+| **In Progress** | A team member is actively working on the task. |
+| **In Review** | The work is complete and is awaiting review, approval, or testing before it can be closed. |
+| **Done** | The task is complete and accepted. It counts toward the project's completion percentage. |
+| **Blocked** | The task cannot progress because it is waiting on a dependency, decision, or external factor. |
+
+To change a task's status, open the task detail panel and click the status badge at the top, or drag the task card to a different column in the Board view.
+
+<Tip>
+  Move tasks to **Blocked** as soon as you know they can't progress, and add a comment in the task thread explaining the blocker. This keeps your team informed, prevents anyone from picking up work that can't move forward, and gives you a clear list of issues to resolve during your next team sync.
+</Tip>
+
+## Set and Track Milestones
+
+Milestones mark significant checkpoints in your project — for example, "MVP feature-complete," "Beta launch," or "Final QA sign-off." Linking tasks to a milestone lets you measure progress toward that checkpoint independently of the overall project.
+
+<Steps>
+  <Step title="Open the Milestones panel">
+    Open your project and click **Milestones** in the top navigation bar. This opens the Milestones panel, which lists all existing milestones and their current completion percentages.
+  </Step>
+  <Step title="Create a new milestone">
+    Click **+ Add Milestone**. A dialog opens where you can enter the milestone name and select a due date from the calendar picker.
+  </Step>
+  <Step title="Save the milestone">
+    Click **Create Milestone**. The milestone appears in the Milestones panel and is now available for tasks to reference.
+  </Step>
+  <Step title="Link tasks to the milestone">
+    Open each task that should contribute to the milestone. In the task detail panel, click the **Milestone** field and select the appropriate milestone from the dropdown. You can link as many tasks as needed to a single milestone.
+  </Step>
+  <Step title="Monitor milestone progress">
+    Return to the Milestones panel at any time to check progress. Each milestone displays a **completion percentage** calculated automatically based on how many of its linked tasks are marked as Done. When all linked tasks are complete, the milestone is marked as achieved.
+  </Step>
+</Steps>
+
+## Filters and Views
+
+Architask AI gives you several ways to slice your task list so you can focus on exactly what's relevant at any moment.
+
+**Filters** let you narrow the task list by one or more criteria:
+- **Assignee** — see only tasks assigned to a specific person
+- **Status** — focus on tasks in a particular stage of the workflow
+- **Priority** — surface Urgent or High priority tasks that need immediate attention
+- **Label** — filter by area of work such as `frontend`, `backend`, or `design`
+- **Due date** — find tasks due this week, overdue, or within a custom date range
+
+Apply filters by clicking the **Filter** button in the project toolbar and selecting your criteria. Multiple filters apply together (AND logic), so you can combine them to get highly specific views — for example, all High priority tasks assigned to a specific person that are currently In Progress.
+
+**Views** give you different spatial perspectives on the same task list:
+- **List view** — a flat, scannable list of all tasks, best for reviewing status and making bulk updates
+- **Board view** — a Kanban layout where columns represent task statuses; ideal for tracking flow and spotting bottlenecks at the team level
+- **Timeline view** — a Gantt-style schedule that shows each task as a horizontal bar across a calendar; best for visualizing task duration, sequencing, and dependencies over time
+
+<Tip>
+  Review the **Timeline view** weekly to check for tasks that are creating unexpected bottlenecks or schedule conflicts. The Timeline makes it easy to see when too much work is stacked in the same week, or when a delayed task is pushing back everything that depends on it.
+</Tip>
+
+## Overdue Tasks
+
+Any task whose due date has passed and that is not yet marked as Done is automatically flagged as **overdue**. Overdue tasks are highlighted in red in the List and Board views so they stand out from tasks that are on track.
+
+You can see a full summary of overdue work in two places:
+- The **Project Dashboard** — the "Overdue tasks" card shows a total count and links to a filtered view of all overdue tasks
+- The **Filter panel** — select **Due date > Overdue** to isolate overdue tasks in any view
+
+When you identify overdue tasks, update their due dates to reflect the new expected completion date, reassign them if the original assignee is blocked or unavailable, or move them to **Blocked** and add a comment explaining why they haven't progressed. Keeping due dates accurate ensures your dashboard and milestone percentages reflect the real state of the project.
+
+## Related Guides
+
+<CardGroup cols={2}>
+  <Card title="Task Breakdown" icon="list-check" href="/guides/task-breakdown">
+    Learn how to structure tasks with priorities, dependencies, and subtasks.
+  </Card>
+  <Card title="Collaboration" icon="users" href="/guides/collaboration">
+    Assign tasks, add comments, and keep your team aligned in real time.
+  </Card>
+  <Card title="AI Planning" icon="wand-magic-sparkles" href="/guides/ai-planning">
+    Use AI to generate and refine project plans before tracking begins.
+  </Card>
+  <Card title="Creating Projects" icon="folder-plus" href="/guides/creating-projects">
+    Configure project settings, templates, and visibility for your team.
+  </Card>
+</CardGroup>

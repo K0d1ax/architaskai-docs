@@ -1,0 +1,124 @@
+---
+title: "Troubleshoot Common Issues in Architask AI"
+sidebarTitle: "Troubleshooting"
+description: "Solutions to common issues in Architask AI including sign-in problems, AI not responding, missing notifications, and integration sync failures."
+---
+
+Most issues in Architask AI can be resolved quickly with a few targeted steps. This page walks you through solutions for the most frequently reported problems, organized by area. Work through each step in order before moving to the next.
+
+## Account & Sign In
+
+<AccordionGroup>
+  <Accordion title="I can't sign in to my account">
+    <Steps>
+      <Step title="Check your credentials">
+        Confirm you're using the correct email address and password. Passwords are case-sensitive.
+      </Step>
+      <Step title="Reset your password">
+        Click the **Forgot Password** link on the sign-in screen and follow the instructions sent to your email.
+      </Step>
+      <Step title="Use the correct sign-in method">
+        If you originally signed up with Google, use the **Sign in with Google** button instead of entering a password manually. The two methods are separate.
+      </Step>
+      <Step title="Check for a verification email">
+        If your account is new, look for a verification email in your inbox. Your account is locked until you verify your email address.
+      </Step>
+      <Step title="Contact support">
+        If none of the above steps resolve the issue, [contact our support team](/help/contact) with your account email and a description of the error you're seeing.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="I didn't receive the email verification">
+    First, check your spam or junk folder — verification emails are occasionally filtered by email providers. If you don't find it there, click **Resend Verification Email** on the sign-in screen. Allow up to 5 minutes for delivery. If you still haven't received it after that, check that you entered the correct email address when you signed up, or [contact support](/help/contact).
+  </Accordion>
+
+  <Accordion title="I was removed from a workspace">
+    Only workspace Admins and Owners can remove and re-invite members. Reach out to the Admin or Owner of the workspace and ask them to send you a new invitation. If you don't know who the Admin is, [contact support](/help/contact) with the workspace name and your account email.
+  </Accordion>
+</AccordionGroup>
+
+## AI Assistant
+
+<AccordionGroup>
+  <Accordion title="The AI Assistant is not generating tasks">
+    <Steps>
+      <Step title="Check your AI request quota">
+        Go to [Settings → Billing](/settings/billing) and confirm you have AI requests remaining for this month. If your quota is exhausted, you'll need to upgrade your plan or wait for the quota to reset.
+      </Step>
+      <Step title="Check prompt length">
+        Ensure your prompt is at least 10 words long. Very short prompts often fail to produce output or are rejected outright by the AI.
+      </Step>
+      <Step title="Refresh and retry">
+        Refresh the page and try submitting your prompt again. Temporary network or API issues can occasionally interrupt a request.
+      </Step>
+      <Step title="Contact support">
+        If the problem persists after following the steps above, [contact our support team](/help/contact) and include the exact prompt you used and the error message (if any) that appeared.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="AI-generated tasks are too vague or irrelevant">
+    The AI Assistant performs best when your prompt includes rich context. Add details such as the project type (e.g. web app, marketing campaign), your tech stack, team size, timeline, scope boundaries, and any known constraints. The [AI Planning guide](/guides/ai-planning) provides prompt templates and before/after examples to help you improve your results significantly.
+  </Accordion>
+
+  <Accordion title="AI request quota exceeded">
+    Your monthly AI request quota resets automatically at the start of each billing cycle. If you regularly hit your limit, consider upgrading to a higher plan for a larger quota. You can review your current usage and upgrade options in [Settings → Billing](/settings/billing).
+  </Accordion>
+</AccordionGroup>
+
+## Tasks & Projects
+
+<AccordionGroup>
+  <Accordion title="A task I created is missing">
+    Start by using the search bar (**Cmd+K** on Mac or **Ctrl+K** on Windows/Linux) to search for the task by name — this searches across all projects, including archived ones. If the task appears under an archived project, you can unarchive the project to restore access. If the task doesn't appear at all, it may have been permanently deleted by another member with the appropriate permissions.
+  </Accordion>
+
+  <Accordion title="I can't edit a task">
+    Your access level on the project may be set to **Viewer**, which allows you to view tasks but not modify them. Contact the project Admin or Owner and ask them to upgrade your role to **Member** or higher. You can see your current role by opening **Project Settings → Members**.
+  </Accordion>
+
+  <Accordion title="Dependencies are showing incorrectly">
+    Try removing the affected dependency and re-adding it. Open the task detail panel, go to the **Dependencies** section, remove the existing link, save, and then re-add it. If the incorrect relationship persists after re-adding, [contact support](/help/contact) with the project name and the task IDs involved.
+  </Accordion>
+</AccordionGroup>
+
+## Integrations
+
+<AccordionGroup>
+  <Accordion title="GitHub sync is not working">
+    <Steps>
+      <Step title="Check the connection status">
+        Go to **Workspace Settings → Integrations → GitHub** and look at the connection status indicator. A yellow or red status means the connection has an issue.
+      </Step>
+      <Step title="Reconnect your GitHub account">
+        Click **Reconnect** to re-authorize Architask AI to access your GitHub account. You'll be redirected to GitHub to confirm permissions.
+      </Step>
+      <Step title="Verify repository access">
+        Confirm that the GitHub repository you're syncing is still accessible to the account or organization you connected. Deleted, renamed, or private repositories with changed permissions are common causes of sync failures.
+      </Step>
+    </Steps>
+
+    For a full guide to setting up and managing the GitHub integration, see [GitHub Integration](/integrations/github).
+  </Accordion>
+
+  <Accordion title="Slack notifications stopped arriving">
+    Go to **Workspace Settings → Integrations → Slack** and check whether the connection is still active. If the status shows as disconnected or expired, click **Re-authorize** to reconnect. Also review your personal notification preferences in [Settings → Notifications](/settings/notifications) to confirm the events you want are still enabled. For full setup instructions, see the [Slack Integration](/integrations/slack) guide.
+  </Accordion>
+</AccordionGroup>
+
+## Performance
+
+<AccordionGroup>
+  <Accordion title="The app is loading slowly">
+    Start by clearing your browser cache and reloading the page — stale cached assets are a common cause of slow load times. Make sure you're using a fully supported browser: **Chrome**, **Firefox**, **Safari**, or **Edge** (all latest versions). Also check your network connection, as Architask AI requires a stable internet connection to load workspace data.
+  </Accordion>
+
+  <Accordion title="Pages are not loading (blank screen)">
+    Browser extensions — particularly ad blockers, privacy tools, and script blockers — can interfere with the app's JavaScript. Temporarily disable your extensions and reload the page to see if that resolves it. You can also test in an incognito or private browsing window, where extensions are typically disabled by default. If the page loads correctly in incognito mode, re-enable your extensions one at a time to identify the culprit.
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  If your issue isn't listed here, our support team is ready to help. Visit the [Contact Support](/help/contact) page to reach us by email, live chat, or community forum.
+</Note>

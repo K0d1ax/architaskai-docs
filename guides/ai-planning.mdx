@@ -1,0 +1,109 @@
+---
+title: "AI Planning Strategies for Better Project Outcomes"
+sidebarTitle: "AI Planning"
+description: "Get the most from Architask AI's planning features. Learn prompt strategies, iterative planning techniques, and how to refine AI-generated task plans."
+---
+
+The AI Assistant in Architask AI is only as effective as the instructions you give it. A vague prompt produces a vague plan; a detailed, context-rich prompt produces a task list that closely reflects the real work your team needs to do. This guide walks you through how to write effective prompts, plan iteratively across project phases, and refine AI output so your final plan is accurate, actionable, and owned by your team.
+
+## Writing Effective Prompts
+
+The quality of the AI-generated task plan depends directly on the quality of your prompt. A good prompt is specific, scoped, and rich with context. It tells the AI not just *what* you want to build, but *how*, *for whom*, and *within what constraints*.
+
+### What to avoid
+
+A prompt like this gives the AI almost nothing to work with:
+
+```text
+Build an app
+```
+
+This produces generic, surface-level tasks that won't reflect your actual project requirements, tech stack, or team structure. You'll spend more time editing the output than you saved by using AI.
+
+### What to aim for
+
+Compare the prompt above to this one:
+
+```text
+Build a mobile-first React web app for restaurant table booking. Include user
+registration, browsing restaurants by location, booking a table, viewing booking
+history, and receiving email confirmations. The tech stack is React, Node.js, and
+PostgreSQL. The team has two frontend engineers, one backend engineer, and one
+designer. We are building an MVP to launch in 8 weeks.
+```
+
+This prompt gives the AI the feature scope, the technology choices, the team composition, and the timeline constraint. The result is a task list that maps directly to real work your team can pick up and execute.
+
+### Tips for stronger prompts
+
+- **Include your tech stack or methodology.** Mentioning React, Scrum, or microservices lets the AI generate tasks that match your team's actual implementation approach.
+- **Specify the scope explicitly.** State whether you're planning an MVP, a phase-one release, or a full product. Without this, the AI may generate either too little or too much.
+- **Mention team size and roles when relevant.** If you have a dedicated QA engineer or a separate DevOps role, including that context helps the AI assign the right kind of tasks to each function.
+- **Break large goals into phases and prompt each phase separately.** A single prompt covering an entire product roadmap tends to produce shallow tasks. Prompting phase by phase gives you more depth and precision for each stage of the work.
+
+## Iterative Planning
+
+You don't have to generate your entire project plan in a single AI session. Iterative planning — running the AI Assistant multiple times as your project evolves — produces better results and gives you more control over the shape of your plan.
+
+Start with a prompt that covers only the first phase of your project. Once you've reviewed and accepted those tasks, open the AI Assistant again and prompt for the next phase. You can also use the AI Assistant to fill in gaps in an existing plan. For example, if your project already has development tasks but is missing QA coverage, you can prompt:
+
+```text
+Add QA and testing tasks for the existing authentication and booking features.
+Include unit tests, integration tests, end-to-end tests, and a regression testing
+checklist before release.
+```
+
+The AI adds the new tasks to your project without touching the tasks you've already created. This approach lets you build up a complete, layered plan incrementally rather than trying to anticipate every task upfront.
+
+## Reviewing and Refining AI Output
+
+AI-generated tasks are a starting point, not a finished plan. Before your team starts working from an AI-generated task list, take time to review and refine it carefully.
+
+<Steps>
+  <Step title="Read every task before accepting">
+    Scan the full list in the AI Assistant panel before clicking **Add to Project**. Look for tasks that are too broad, duplicated, or irrelevant to your actual scope. It's faster to remove them now than to clean up the project later.
+  </Step>
+  <Step title="Edit titles to match your team's language">
+    The AI uses generic language. Replace it with the terminology your team actually uses — for example, rename "Implement authentication system" to "Build JWT login flow with refresh token support" if that's how your team describes the work.
+  </Step>
+  <Step title="Adjust priorities and due dates">
+    AI-generated tasks don't have realistic due dates or priorities — you need to set these based on your actual timeline, team capacity, and business priorities. Go through each task and assign a priority level and due date before distributing work.
+  </Step>
+  <Step title="Remove tasks that don't apply">
+    The AI errs on the side of thoroughness and may include tasks that don't match your project's scope, constraints, or team structure. Delete anything that doesn't belong rather than leaving it in the project as noise.
+  </Step>
+  <Step title="Add tasks the AI missed">
+    No AI-generated plan is complete. After reviewing the output, add any tasks the AI overlooked — internal review checkpoints, stakeholder demos, infrastructure setup steps, or process tasks specific to your team's workflow.
+  </Step>
+</Steps>
+
+<Tip>
+  For a multi-phase project, try this phase-by-phase prompt strategy:
+
+  - **Phase 1 prompt:** "Plan the discovery and design phase for [project description]. Include user research, wireframing, design system setup, and stakeholder review."
+  - **Phase 2 prompt:** "Plan the development phase for [project description]. The design phase is complete. Include backend API development, frontend implementation, and internal code review."
+  - **Phase 3 prompt:** "Plan the QA and launch phase for [project description]. Include regression testing, staging deployment, production release, and post-launch monitoring."
+
+  Running a separate prompt for each phase gives you focused, detailed task lists rather than one shallow overview.
+</Tip>
+
+<Note>
+  AI suggestions are a starting point. Your team's expertise — knowledge of the codebase, the customer, and the constraints — is what makes the plan accurate. Treat AI output as a scaffold, not a specification.
+</Note>
+
+## Related Guides
+
+<CardGroup cols={2}>
+  <Card title="Task Breakdown" icon="list-check" href="/guides/task-breakdown">
+    Learn how to break goals into actionable tasks manually or with AI assistance.
+  </Card>
+  <Card title="AI Assistant Concepts" icon="wand-magic-sparkles" href="/concepts/ai-assistant">
+    Understand how the AI Assistant works and what it can do across Architask AI.
+  </Card>
+  <Card title="Creating Projects" icon="folder-plus" href="/guides/creating-projects">
+    Set up a new project and choose the right template and view for your workflow.
+  </Card>
+  <Card title="Progress Tracking" icon="chart-line" href="/guides/progress-tracking">
+    Monitor task completion, milestones, and project health with dashboards.
+  </Card>
+</CardGroup>
